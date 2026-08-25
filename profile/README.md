@@ -12,7 +12,7 @@ This organization is a collection of repos where I play, learn, and test out new
 Let's groove on! 😎
 
 **What's Here?**
-- 🐚 `experiments` — small things I'm trying out
-- 🏄 `playground` — bigger experiments and prototypes
-- 🌊 `forks` — projects I'm exploring or modifying
-- 🪸 `learning` — things I'm rebuilding to understand
+- 🐚 [`experiments`](https://github.com/jenniferlieu-sandbox?q=topic%3Aexperiment) — small things I'm trying out
+- 🏄 [`playground`](https://github.com/jenniferlieu-sandbox?q=topic%3Aplayground) — bigger experiments and prototypes
+- 🌊 [`forks`](https://github.com/jenniferlieu-sandbox?q=topic%3Afork) — projects I'm exploring or modifying
+- 🪸 [`learning`](https://github.com/jenniferlieu-sandbox?q=topic%3Alearning) — things I'm saving copies of or rebuilding to understand
