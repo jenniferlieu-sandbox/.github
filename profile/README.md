@@ -1,4 +1,4 @@
-# 🏖️ Jennifer's Sandbox
+# 🏖️ Welcome to my beach world! 🌊
 
 <img
   width="300"
@@ -6,8 +6,6 @@
   align="right"
   src="https://github.com/user-attachments/assets/2a6e4f03-8fbc-4faa-b319-52f4a212f4cd"
 />
-
-Welcome to my beach world! 🌊
 
 This organization is a collection of repos where I play, learn, and test out new features and technologies~ ☀️🌺
 
