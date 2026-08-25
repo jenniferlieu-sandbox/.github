@@ -1,2 +1,13 @@
-# .github
-Special profile readme repository jenniferlieu-sandbox/.github is a ✨special ✨ repository that you can use to add a README.md to your public organization profile, visible to anyone. Make sure it’s public and initialize it with a README in the profile directory to get started.
+# 🏖️ Jennifer's Sandbox
+
+Welcome to my beach world! 🌊
+
+This organization is a collection of repos where I play, learn, and test out new features and technologies~ ☀️🌺
+
+Let's groove on! 😎
+
+**What's Here?**
+- 🐚 `experiments` — small things I'm trying out
+- 🏄 `playground` — bigger experiments and prototypes
+- 🌊 `forks` — projects I'm exploring or modifying
+- 🪸 `learning` — things I'm rebuilding to understand
